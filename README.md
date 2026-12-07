@@ -1,9 +1,13 @@
 # Beyond Spectral Fidelity: Local-to-Global Discriminative Self-Distillation for Hyperspectral Image Classification
 
-**Lei Hu, Fujing Zhou, Jinling Zhao, Linsheng Huang**
+**Lei Hu, Fujing Zhou, Yulong Wang, Chao Ruan, Jinling Zhao, Shucun Ju, Linsheng Huang**
 
-School of Internet, Anhui University, Hefei, China
-National Engineering Research Center for Agro-Ecological Big Data Analysis and Application, Anhui University, Hefei, China
+School of Internet, Anhui University, Hefei 230039, China
+  (Lei Hu, Fujing Zhou, Yulong Wang, Chao Ruan, Jinling Zhao, Linsheng Huang)
+National Engineering Research Center for Agro-Ecological Big Data Analysis and Application,
+Anhui University, Hefei 230039, China
+  (Lei Hu, Yulong Wang, Chao Ruan, Jinling Zhao, Shucun Ju, Linsheng Huang)
+Anhui Climate Centre, Hefei 230001, China (Shucun Ju)
 
 ---
 
